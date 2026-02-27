@@ -1,0 +1,14 @@
+{
+  "words": [
+    {
+      "word": "مرحباً",
+      "video_path": "videos/hello.mp4"
+    },
+    {
+      "word": "شكراً",
+      "video_path": "videos/thanks.mp4"
+    }
+  ],
+  "trainings": [],
+  "exported_at": "2025-04-06T19:15:08.827061"
+}
